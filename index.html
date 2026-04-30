@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Advanced To-Do UI</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h2>To-Do List</h2>
+
+      <!-- Search -->
+      <div class="search-box">
+        <input type="text" placeholder="Search tasks..." />
+      </div>
+
+      <!-- Add Task -->
+      <div class="input-group">
+        <input type="text" placeholder="Add a task..." />
+        <button>Add</button>
+      </div>
+
+      <!-- Progress -->
+      <div class="progress-section">
+        <div class="progress-bar">
+          <div class="progress"></div>
+        </div>
+        <div class="progress-count"></div>
+      </div>
+
+      <!-- Tasks -->
+      <ul id="task-list">
+        <!-- <li class="completed">
+          <span class="task-text">Completed Task</span>
+          <div class="actions">
+            <button class="complete-btn">✔</button>
+            <button class="edit-btn">✏</button>
+            <button class="delete-btn">✖</button>
+          </div>
+        </li> -->
+      </ul>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
